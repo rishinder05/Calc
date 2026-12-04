@@ -1,0 +1,19 @@
+.container
+{
+    border: 2px solid black;
+    width: 20%;
+    padding: 10px;
+    background: gray;
+    border-radius: 10px;
+}
+button
+{
+    border-radius: 50%;
+    border: 2px solid lightblue;
+    box-shadow: 1px 3px black;
+}
+.parent
+{
+    display: flex;
+    justify-content: space-evenly;
+}
