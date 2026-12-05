@@ -35,6 +35,7 @@ calc.html
         <script src="myscript.js"></script>
     </head>
     <body>
+        <h1>U Rishinder (26008317)</h1>
         <div class="container">   
             <input type="text" id="display" disabled>
             <br><br>
